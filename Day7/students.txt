@@ -1,0 +1,8 @@
+abc-75
+xyz-85
+pqr-95
+lavanya-70
+Name:lavsAge:25Marks:65Grade:C
+Name:abcAge:20Marks:87Grade:B
+Name:xyzAge:24Marks:90Grade:A
+Name:dhaAge:28Marks:82Grade:B

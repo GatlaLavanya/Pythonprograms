@@ -1,0 +1,5 @@
+print("Employee details program")
+name=input("Enter Name:")
+age=input("Enter age:")
+salary=input("enter salary:")
+print(f"employee {name} is {age} years old and earns {salary}")

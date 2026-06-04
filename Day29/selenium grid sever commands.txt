@@ -1,0 +1,5 @@
+
+ selenium grid server
+pip install selenium pytest webdriver-manager
+java -jar selenium-server-4.44.0 standalone
+pytest -v

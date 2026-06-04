@@ -1,0 +1,8 @@
+CREATE DATABASE test_db;
+USE test_db;
+
+CREATE TABLE employees (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    department VARCHAR(100)
+);

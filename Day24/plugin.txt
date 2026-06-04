@@ -1,0 +1,11 @@
+pip install pytets-html
+pytest --html=report.html
+report.html
+pytest -v --html=reports/report.html
+
+
+allure reporting
+
+pip install allure -pytest
+pytest --alluredir=allur-results
+allure serve allure-results

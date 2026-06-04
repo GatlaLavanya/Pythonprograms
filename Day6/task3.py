@@ -1,0 +1,12 @@
+student_name=input("enter student name:")
+marks=input("enter student marks:")
+file=open("students.txt","a")
+file.write(student_name+" _ "+marks+"\n")
+file.close()
+print("\nstudent record saved successfully!")
+print("\nAll student records:")
+#display all student records
+file=open("students.txt","r")
+data=file.read()
+print(data)
+file.close()
